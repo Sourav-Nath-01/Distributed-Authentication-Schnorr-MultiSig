@@ -1,0 +1,5 @@
+# Generated key material (private keys) - never commit
+keys/
+__pycache__/
+*.pyc
+.venv/
